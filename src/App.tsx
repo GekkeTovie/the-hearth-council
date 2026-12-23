@@ -943,7 +943,25 @@ export default function App({ signInOutcome, signInPending }: AppProps) {
             </span>
             <p>
               <strong>The Hearth Council</strong>
-              <span>Built by GekkeTovie for Pollinations quest #23940 · MIT licence</span>
+              <span>
+                Built by{' '}
+                <a
+                  href="https://github.com/GekkeTovie"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  style={{ display: 'inline-block', padding: '0.3rem 0.1rem', color: 'var(--amber)', fontWeight: 700, textDecoration: 'underline', textUnderlineOffset: '3px' }}
+                >
+                  GekkeTovie
+                </a>{' '}
+                (<a
+                  href="https://tovie.it.com"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  style={{ display: 'inline-block', padding: '0.3rem 0.1rem', color: 'var(--amber)', fontWeight: 700, textDecoration: 'underline', textUnderlineOffset: '3px' }}
+                >
+                  tovie.it.com
+                </a>) for Pollinations quest #23940 · MIT licence
+              </span>
             </p>
           </div>
           <div className="footer-links">
