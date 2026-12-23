@@ -13,7 +13,7 @@ table agrees on, where it splits, and one thing worth trying this week.
 - **Play:** https://the-hearth-council.vercel.app
 - **Source:** https://github.com/GekkeTovie/the-hearth-council
 - **Quest:** https://github.com/pollinations/pollinations/issues/23940
-- Built by [GekkeTovie](https://github.com/GekkeTovie). MIT licence.
+- Built by [GekkeTovie](https://github.com/GekkeTovie) · [tovie.it.com](https://tovie.it.com). MIT licence.
 
 ![The Hearth Council landing page](docs/screenshots/desktop.jpg)
 

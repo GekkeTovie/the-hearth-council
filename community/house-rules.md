@@ -70,5 +70,6 @@ with the code.
 
 ## 6. Credit
 
-The Hearth Council, the Lamp & Anchor and the six regulars were written by GekkeTovie for Pollinations
+The Hearth Council, the Lamp & Anchor and the six regulars were written by [GekkeTovie](https://github.com/GekkeTovie)
+([tovie.it.com](https://tovie.it.com)) for Pollinations
 quest [#23940](https://github.com/pollinations/pollinations/issues/23940). MIT licence.
